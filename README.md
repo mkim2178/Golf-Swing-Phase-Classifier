@@ -87,6 +87,6 @@ The same CNN architecture was trained using four different random seeds while ke
 | 42 | 0.2258 | 100.00% |
 | 123 | 0.3426 | 91.67% |
 | 990099 | 0.3086 | 100.00% |
-| **Mean** | **0.3000** | **93.75%** |
+| **Mean** | **0.3002** | **93.75%** |
 
 Due to the limited dataset size and variation, these results should not be interpreted as evidence of strong generalization to unseen golfers or recording environments.
